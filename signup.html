@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Join Now - Rewards</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Create Your Account</h1>
+        <form action="/submit-signup" method="POST">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" required><br><br>
+
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Security</legend>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </fieldset>
+
+            <br>
+            <button type="submit">Create Account</button>
+        </form>
+    </body>
+</html>
